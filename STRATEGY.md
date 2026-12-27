@@ -33,3 +33,5 @@ with closed-eye arcs, never "Zzz").
   `(MAKEFUN_OUTPUT_DIR or /output)/entry.png`, creating the directory
   if needed. Deterministic output (seeded starfield), no external
   assets, fonts, or network. Flat shapes compress well under 1 MiB.
+
+Validated locally before submission.
